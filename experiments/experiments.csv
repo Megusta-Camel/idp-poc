@@ -1,0 +1,2 @@
+run_id,timestamp,model_type,task,status,train_time_sec,C,accuracy,f1
+run_20260510_031917_0000,2026-05-10T03:19:17.025900,tfidf_logreg,classification,completed,0.0,1.0,0.85,0.83

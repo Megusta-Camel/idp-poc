@@ -1,0 +1,19 @@
+[
+  {
+    "run_id": "run_20260510_031917_0000",
+    "timestamp": "2026-05-10T03:19:17.025900",
+    "model_type": "tfidf_logreg",
+    "task": "classification",
+    "hyperparameters": {
+      "C": 1.0
+    },
+    "metrics": {
+      "accuracy": 0.85,
+      "f1": 0.83
+    },
+    "dataset_info": {},
+    "train_time_sec": 0.0,
+    "status": "completed",
+    "notes": ""
+  }
+]

@@ -1,0 +1,196 @@
+{
+  "shipping_order": {
+    "doc_type": "shipping_order",
+    "description": "Shipping Order / Bill of Lading \u2014 transport and delivery details",
+    "fields": [
+      {
+        "name": "order_id",
+        "type": "reference",
+        "description": "Order reference number"
+      },
+      {
+        "name": "ship_name",
+        "type": "string",
+        "description": "Shipping recipient name"
+      },
+      {
+        "name": "ship_address",
+        "type": "string",
+        "description": "Shipping street address"
+      },
+      {
+        "name": "ship_city",
+        "type": "string",
+        "description": "Shipping city"
+      },
+      {
+        "name": "ship_country",
+        "type": "string",
+        "description": "Shipping country"
+      },
+      {
+        "name": "customer_name",
+        "type": "string",
+        "description": "Customer name"
+      },
+      {
+        "name": "order_date",
+        "type": "date",
+        "description": "Order date"
+      },
+      {
+        "name": "shipped_date",
+        "type": "date",
+        "description": "Date shipped"
+      },
+      {
+        "name": "shipper_name",
+        "type": "string",
+        "description": "Shipping company name"
+      },
+      {
+        "name": "total_price",
+        "type": "currency",
+        "description": "Total order price"
+      },
+      {
+        "name": "products",
+        "type": "string",
+        "description": "Product list with quantities"
+      }
+    ]
+  },
+  "commercial_invoice": {
+    "doc_type": "commercial_invoice",
+    "description": "Commercial Invoice \u2014 billing and payment details",
+    "fields": [
+      {
+        "name": "order_id",
+        "type": "reference",
+        "description": "Invoice/order reference"
+      },
+      {
+        "name": "customer_name",
+        "type": "string",
+        "description": "Customer/contact name"
+      },
+      {
+        "name": "customer_address",
+        "type": "string",
+        "description": "Customer address"
+      },
+      {
+        "name": "customer_city",
+        "type": "string",
+        "description": "Customer city"
+      },
+      {
+        "name": "customer_country",
+        "type": "string",
+        "description": "Customer country"
+      },
+      {
+        "name": "order_date",
+        "type": "date",
+        "description": "Order/invoice date"
+      },
+      {
+        "name": "total_price",
+        "type": "currency",
+        "description": "Total invoice price"
+      },
+      {
+        "name": "products",
+        "type": "string",
+        "description": "Product details with unit prices"
+      }
+    ]
+  },
+  "purchase_order": {
+    "doc_type": "purchase_order",
+    "description": "Purchase Order \u2014 procurement document",
+    "fields": [
+      {
+        "name": "order_id",
+        "type": "reference",
+        "description": "Purchase order number"
+      },
+      {
+        "name": "customer_name",
+        "type": "string",
+        "description": "Buyer/customer name"
+      },
+      {
+        "name": "order_date",
+        "type": "date",
+        "description": "Order date"
+      },
+      {
+        "name": "shipped_date",
+        "type": "date",
+        "description": "Shipping date"
+      },
+      {
+        "name": "products",
+        "type": "string",
+        "description": "Products ordered"
+      },
+      {
+        "name": "total_price",
+        "type": "currency",
+        "description": "Total order value"
+      },
+      {
+        "name": "employee_name",
+        "type": "string",
+        "description": "Employee handling order"
+      },
+      {
+        "name": "shipper_name",
+        "type": "string",
+        "description": "Shipping provider"
+      }
+    ]
+  },
+  "inventory_report": {
+    "doc_type": "inventory_report",
+    "description": "Inventory Report \u2014 stock level and warehouse summary",
+    "fields": [
+      {
+        "name": "report_id",
+        "type": "reference",
+        "description": "Report reference number"
+      },
+      {
+        "name": "report_date",
+        "type": "date",
+        "description": "Report date"
+      },
+      {
+        "name": "product_name",
+        "type": "string",
+        "description": "Product names listed"
+      },
+      {
+        "name": "quantity_in_stock",
+        "type": "number",
+        "description": "Stock quantities"
+      },
+      {
+        "name": "unit_price",
+        "type": "currency",
+        "description": "Unit prices"
+      },
+      {
+        "name": "total_value",
+        "type": "currency",
+        "description": "Total inventory value"
+      },
+      {
+        "name": "warehouse_location",
+        "type": "string",
+        "description": "Warehouse/category"
+      }
+    ]
+  }
+}

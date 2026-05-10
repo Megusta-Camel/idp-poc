@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Models (large binaries)
+models/classification/*.pkl
+models/classification/transformer_classifier/
+models/extraction/*
+!models/classification/.gitkeep
+!models/extraction/.gitkeep
+
+# Data (tracked via DVC)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/processed/ocr_output/.gitkeep
+!data/labels/.gitkeep
+!data/splits/.gitkeep
+
+# DVC
+.dvc/tmp/
+.dvc/cache/
+*.dvc
+!data/.gitkeep
+
+# Results
+results/*
+!results/.gitkeep
+
+# Temporary
+.tmp_trainer/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+*.swp
+*.swo
+*~
